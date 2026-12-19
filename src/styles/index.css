@@ -1,0 +1,25 @@
+:root {
+  --section-bg: url("../assets/images/bg2.jpeg");
+}
+
+:root[data-theme="dark"],
+.dark {
+  --section-bg: url("../assets/images/background.jpeg");
+}
+
+#bg,
+.bg-section {
+  background-image: var(--section-bg);
+  background-size: cover;
+  background-position: center;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
