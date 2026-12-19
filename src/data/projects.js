@@ -8,7 +8,7 @@ export const projects = [
     id: "portfolio-website",
     title: "Portfolio Website",
     image: project1,
-    description: "A modern responsive portfolio built using HTML, Tailwind CSS, and JavaScript.",
+    description: "A modern responsive portfolio built with React.",
     repo: "https://github.com/sara-ali7",
   },
   {
